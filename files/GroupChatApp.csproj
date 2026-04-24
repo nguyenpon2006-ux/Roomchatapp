@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>GroupChatApp</AssemblyName>
+    <RootNamespace>GroupChatApp</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Supabase .NET Client - phiên bản ổn định mới nhất -->
+    <PackageReference Include="Supabase" Version="1.0.0" />
+    <!-- Newtonsoft JSON -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <!-- BCrypt cho mã hóa mật khẩu -->
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    <!-- Websocket >= 5.1.1 để tương thích Supabase 1.0.0 -->
+    <PackageReference Include="Websocket.Client" Version="5.1.1" />
+  </ItemGroup>
+
+</Project>
